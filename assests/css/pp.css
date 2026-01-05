@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000;
+}
+
+/* Privacy Policy Section */
+.privacy-policy {
+    background-color: #000;
+    padding: 60px 20px;
+    color: #fff;
+    margin-top: 120px;
+}
+
+.privacy-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.heading {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.heading span {
+    color: #0ef;
+}
+
+.policy-section {
+    margin-bottom: 30px;
+}
+
+.policy-section h3 {
+    font-size: 20px;
+    color: #0ef;
+    margin-bottom: 10px;
+}
+
+.policy-section p {
+    font-size: 15px;
+    color: #fff;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .policy-section h3 {
+        font-size: 20px;
+    }
+
+    .policy-section p {
+        font-size: 15px;
+    }
+}
